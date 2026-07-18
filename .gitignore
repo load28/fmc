@@ -1,0 +1,12 @@
+# Rust
+crates/fm-parser/target/
+
+# Node / TanStack Start
+web/node_modules/
+web/dist/
+web/.tanstack/
+web/src/routeTree.gen.ts
+
+# misc
+*.log
+.DS_Store
